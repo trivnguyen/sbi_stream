@@ -22,7 +22,9 @@ dependencies = [
     "tqdm",
     "matplotlib",
     "scipy",
+    "ugali",
+    "pygaia",
 ]
 
-[tool.setuptools]
-packages = ["sbi_stream"]
+[tool.setuptools.packages.find]
+include = ["sbi_stream*"]
